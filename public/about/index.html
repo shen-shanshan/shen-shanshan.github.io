@@ -106,7 +106,7 @@
     
     
     "mainEntityOfPage": "true",
-    "wordCount": "377"
+    "wordCount": "1"
   }]
   </script>
 
@@ -625,121 +625,7 @@
   
   <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">
     
-     <div
-      class="order-first lg:ml-auto px-0 lg:order-last ltr:lg:pl-8 rtl:lg:pr-8">
-      <div class="toc ltr:pl-5 rtl:pr-5 print:hidden lg:sticky lg:top-[140px]">
-
-         <details open id="TOCView"
-  class="toc-right mt-0 overflow-y-scroll overscroll-contain scrollbar-thin scrollbar-track-neutral-200 scrollbar-thumb-neutral-400 dark:scrollbar-track-neutral-800 dark:scrollbar-thumb-neutral-600 rounded-lg ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 hidden lg:block">
-  <summary
-    class="block py-1 text-lg font-semibold cursor-pointer bg-neutral-100 text-neutral-800 ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 dark:bg-neutral-700 dark:text-neutral-100 lg:hidden">
-    Table of Contents
-  </summary>
-  <div
-    class="min-w-[220px] py-2 border-dotted ltr:-ml-5 ltr:border-l ltr:pl-5 rtl:-mr-5 rtl:border-r rtl:pr-5 dark:border-neutral-600">
-    <nav id="TableOfContents">
-  <ul>
-    <li><a href="#overview">Overview</a></li>
-    <li><a href="#experiences">Experiences</a></li>
-    <li><a href="#open-source-contributions">Open Source Contributions</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#programming-skills">Programming Skills</a></li>
-    <li><a href="#multilingual-skills">Multilingual Skills</a></li>
-    <li><a href="#contact-me">Contact me</a></li>
-  </ul>
-</nav>
-  </div>
-</details>
-<details class="toc-inside mt-0 overflow-hidden rounded-lg ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 lg:hidden">
-  <summary
-    class="py-1 text-lg font-semibold cursor-pointer bg-neutral-100 text-neutral-800 ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 dark:bg-neutral-700 dark:text-neutral-100 lg:hidden">
-    Table of Contents
-  </summary>
-  <div
-    class="py-2 border-dotted border-neutral-300 ltr:-ml-5 ltr:border-l ltr:pl-5 rtl:-mr-5 rtl:border-r rtl:pr-5 dark:border-neutral-600">
-    <nav id="TableOfContents">
-  <ul>
-    <li><a href="#overview">Overview</a></li>
-    <li><a href="#experiences">Experiences</a></li>
-    <li><a href="#open-source-contributions">Open Source Contributions</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#programming-skills">Programming Skills</a></li>
-    <li><a href="#multilingual-skills">Multilingual Skills</a></li>
-    <li><a href="#contact-me">Contact me</a></li>
-  </ul>
-</nav>
-  </div>
-</details>
-
-<script>
-
-  var margin = 200;
-  var marginError = 50;
-
-  (function () {
-    var $window = $(window);
-    var $toc = $('#TOCView');
-    var tocHeight = $toc.height();
-
-    function onResize() {
-      var windowAndMarginHeight = $window.height() - margin;
-      if(tocHeight >= windowAndMarginHeight) {
-        $toc.css("overflow-y", "scroll")
-        $toc.css("max-height", (windowAndMarginHeight + marginError) + "px")
-      } else {
-        $toc.css("overflow-y", "hidden")
-        $toc.css("max-height", "9999999px")
-      }
-    }
-
-    $window.on('resize', onResize);
-    $(document).ready(onResize);
-  })();
-
-
-
-  (function () {
-    var $toc = $('#TableOfContents');
-    if ($toc.length > 0) {
-      var $window = $(window);
-
-      function onScroll() {
-        var currentScroll = $window.scrollTop();
-        var h = $('.anchor');
-        var id = "";
-        h.each(function (i, e) {
-          e = $(e);
-          if (e.offset().top - $(window).height()/3 <= currentScroll) {
-            id = decodeURIComponent(e.attr('id'));
-          }
-        });
-        var active = $toc.find('a.active');      
-        if (active.length == 1 && active.eq(0).attr('href') == '#' + id) return true;
-
-        active.each(function (i, e) {
-          
-            $(e).removeClass('active');
-          
-        });
-        $toc.find('a[href="#' + id + '"]').addClass('active')
-        $toc.find('a[href="#' + id + '"]').parentsUntil('#TableOfContents').each(function (i, e) {
-          $(e).children('a').parents('ul').show();          
-        });
-      }
-
-      $window.on('scroll', onScroll);
-      $(document).ready(function () {
-        
-        onScroll();
-      });
-    }
-  })();
-
-
-</script>
-   </div>
-      </div>
-      
+    
 
       <div class="min-w-0 min-h-0 max-w-fit">
         
@@ -747,40 +633,24 @@
 
 
         <div class="article-content max-w-prose mb-20">
-          <hr>
+          <p><a href="https://shen-shanshan.github.io/profile/" target="_blank">https://shen-shanshan.github.io/profile/</a></p>
+<!--
+## Overview
 
+I am currently a senior software engineer working at [<u>AMD ROCm</u>](https://www.amd.com/en/products/software/rocm.html) (previously at [<u>Huawei Ascend</u>](https://www.hiascend.com/)), building vLLM inference engine for GPU/NPU software ecosystem.
 
-<h2 class="relative group">Overview 
-    <div id="overview" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
-            style="text-decoration-line: none !important;" href="#overview" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
-<p>I am currently a senior software engineer working at <a href="https://www.amd.com/en/products/software/rocm.html" target="_blank"><u>AMD ROCm</u></a> (previously at <a href="https://www.hiascend.com/" target="_blank"><u>Huawei Ascend</u></a>), building vLLM inference engine for GPU/NPU software ecosystem.</p>
-<p>I am also a maintainer/member of <a href="https://github.com/vllm-project" target="_blank">vllm-project</a>, mainly focusing on:</p>
-<ul>
-<li>Performance optimization for AMD Instinct GPUs (especially DeepSeek model family).</li>
-<li>Multi-modality inference (especially ViT execution optimization).</li>
-<li>Hardware portability (especially OOT device extensibility).</li>
-</ul>
-<p>Before this, I was a student at <a href="https://www.bjtu.edu.cn/" target="_blank">Beijing Jiao Tong University</a> (BSc/MSc), majoring in communication engineering. You can see my projects at my <a href="https://github.com/shen-shanshan" target="_blank">Github</a> or see my technical blogs at my <a href="https://www.zhihu.com/people/sss-53-26" target="_blank">Zhihu</a>.</p>
-<hr>
+I am also a maintainer/member of [vllm-project](https://github.com/vllm-project), mainly focusing on:
 
+- Performance optimization for AMD Instinct GPUs (especially DeepSeek model family).
+- Multi-modality inference (especially ViT execution optimization).
+- Hardware portability (especially OOT device extensibility).
 
-<h2 class="relative group">Experiences 
-    <div id="experiences" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
-            style="text-decoration-line: none !important;" href="#experiences" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
+Before this, I was a student at [Beijing Jiao Tong University](https://www.bjtu.edu.cn/) (BSc/MSc), majoring in communication engineering. You can see my projects at my [Github](https://github.com/shen-shanshan) or see my technical blogs at my [Zhihu](https://www.zhihu.com/people/sss-53-26).
+
+---
+
+## Experiences
+
 <ol class="border-l-2 border-primary-500 dark:border-primary-300 list-none">
 
 
@@ -1019,24 +889,13 @@ Studying at School of Electronic and Information Engineering, majoring in commun
 
 
 </ol>
-<hr>
-<!-- ## Publications -->
 
+## Open Source Contributions
 
-<h2 class="relative group">Open Source Contributions 
-    <div id="open-source-contributions" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
-            style="text-decoration-line: none !important;" href="#open-source-contributions" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
-<p>Overall, I have contributed <a href="https://github.com/pulls?q=is%3Apr&#43;author%3Ashen-shanshan&#43;is%3Amerged&#43;is%3Apublic&#43;org%3Avllm-project" target="_blank">173 PRs</a> to the vLLM ecosystem. Find more details about all PRs I have contributed <a href="https://github.com/pulls?q=is%3Apr&#43;author%3Ashen-shanshan&#43;is%3Amerged&#43;is%3Apublic" target="_blank">here</a>.</p>
-<ul>
-<li>Maintainer of <a href="https://github.com/vllm-project/vllm" target="_blank">vllm</a>:</li>
-</ul>
+Overall, I have contributed [173 PRs](https://github.com/pulls?q=is%3Apr+author%3Ashen-shanshan+is%3Amerged+is%3Apublic+org%3Avllm-project) to the vLLM ecosystem. Find more details about all PRs I have contributed [here](https://github.com/pulls?q=is%3Apr+author%3Ashen-shanshan+is%3Amerged+is%3Apublic).
+
+- Maintainer of [vllm](https://github.com/vllm-project/vllm):
+
 <a id="github-568f791b42d4be0a5e9ff24a3bc05a89" target="_blank" href="https://github.com/vllm-project/vllm" class="cursor-pointer">
   <div
     class="w-full md:w-auto pt-3 p-5 border border-neutral-200 dark:border-neutral-700 border rounded-md shadow-2xl">
@@ -1116,9 +975,9 @@ Studying at School of Electronic and Information Engineering, majoring in commun
       .catch(error => console.error(error))
   </script>
 </a>
-<ul>
-<li>Core contributor to <a href="https://github.com/vllm-project/vllm-ascend" target="_blank">vllm-ascend</a>:</li>
-</ul>
+
+- Core contributor to [vllm-ascend](https://github.com/vllm-project/vllm-ascend):
+
 <a id="github-af0f68a4623992f3d547da57b51b7fe4" target="_blank" href="https://github.com/vllm-project/vllm-ascend" class="cursor-pointer">
   <div
     class="w-full md:w-auto pt-3 p-5 border border-neutral-200 dark:border-neutral-700 border rounded-md shadow-2xl">
@@ -1198,19 +1057,9 @@ Studying at School of Electronic and Information Engineering, majoring in commun
       .catch(error => console.error(error))
   </script>
 </a>
-<hr>
 
+## Projects
 
-<h2 class="relative group">Projects 
-    <div id="projects" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
-            style="text-decoration-line: none !important;" href="#projects" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
 <a id="github-1978e2ddd6078ee54f140078cbc5e564" target="_blank" href="https://github.com/shen-shanshan/cs-self-learning" class="cursor-pointer">
   <div
     class="w-full md:w-auto pt-3 p-5 border border-neutral-200 dark:border-neutral-700 border rounded-md shadow-2xl">
@@ -1290,7 +1139,9 @@ Studying at School of Electronic and Information Engineering, majoring in commun
       .catch(error => console.error(error))
   </script>
 </a>
+
 <br>
+
 <a id="github-ca2302fd925bbd3bfddfe39d5bec6d48" target="_blank" href="https://github.com/shen-shanshan/vllm-dev-skills" class="cursor-pointer">
   <div
     class="w-full md:w-auto pt-3 p-5 border border-neutral-200 dark:border-neutral-700 border rounded-md shadow-2xl">
@@ -1370,7 +1221,9 @@ Studying at School of Electronic and Information Engineering, majoring in commun
       .catch(error => console.error(error))
   </script>
 </a>
+
 <br>
+
 <a id="github-ba8ef04e8d26993f0d71e7059a343310" target="_blank" href="https://github.com/shen-shanshan/vllm-maintainer-shepherd-dashboard" class="cursor-pointer">
   <div
     class="w-full md:w-auto pt-3 p-5 border border-neutral-200 dark:border-neutral-700 border rounded-md shadow-2xl">
@@ -1450,19 +1303,9 @@ Studying at School of Electronic and Information Engineering, majoring in commun
       .catch(error => console.error(error))
   </script>
 </a>
-<hr>
 
+## Programming Skills
 
-<h2 class="relative group">Programming Skills 
-    <div id="programming-skills" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
-            style="text-decoration-line: none !important;" href="#programming-skills" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
 
 
 <div id="gallery-2fdcc83a239e18dfe418be128e8400a3" class="gallery">
@@ -1490,44 +1333,23 @@ Studying at School of Electronic and Information Engineering, majoring in commun
   <img src="https://img.shields.io/badge/-LeetCode-3f3f46?style=flat&logo=leetcode&logoColor=FFA116" class="grid-w20" />
 
 </div>
-<hr>
 
+## Multilingual Skills
 
-<h2 class="relative group">Multilingual Skills 
-    <div id="multilingual-skills" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
-            style="text-decoration-line: none !important;" href="#multilingual-skills" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
-<ul>
-<li>English: IELTS overall band score of <strong>6.5</strong></li>
-</ul>
-<hr>
+- English: IELTS overall band score of **6.5**
 
+## Contact me
 
-<h2 class="relative group">Contact me 
-    <div id="contact-me" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
-            style="text-decoration-line: none !important;" href="#contact-me" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
 <p>Feel free to drop me an email, <b><a href="shanshanshen333@gmail.com">gmail</a></b> or <b><a href="467638484@qq.com">qq-mail</a></b> are both available.</p>
-<p>You can also have my WeChat through the picture shown below:</p>
+
+You can also have my WeChat through the picture shown below:
+
 <center>
     <img src="./images/WeChat.png" width="200" alt="WeChat">
 </center>
-<blockquote>
-<p>NOTE: Remember to add a description about your intentions before sending a request.</p>
-</blockquote>
-<hr>
+
+> NOTE: Remember to add a description about your intentions before sending a request.
+-->
 
           
           
@@ -1575,13 +1397,7 @@ Studying at School of Electronic and Information Engineering, majoring in commun
   </footer>
 </article>
 
-      <div id="top-scroller" class="pointer-events-none absolute top-[110vh] bottom-0 w-12 ltr:right-0 rtl:left-0">
-  <a href="#the-top"
-    class="pointer-events-auto sticky top-[calc(100vh-5.5rem)] flex h-12 w-12 mb-16 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
-    aria-label="Scroll to top" title="Scroll to top">
-    &uarr;
-  </a>
-</div>
+      
     </main><footer id="site-footer" class="py-10 print:hidden">
   
   

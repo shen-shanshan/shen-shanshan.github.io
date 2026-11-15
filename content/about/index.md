@@ -6,8 +6,9 @@ showRelatedContent: false
 showDate: false
 ---
 
----
+https://shen-shanshan.github.io/profile/
 
+<!--
 ## Overview
 
 I am currently a senior software engineer working at [<u>AMD ROCm</u>](https://www.amd.com/en/products/software/rocm.html) (previously at [<u>Huawei Ascend</u>](https://www.hiascend.com/)), building vLLM inference engine for GPU/NPU software ecosystem.
@@ -48,10 +49,6 @@ Studying at School of Electronic and Information Engineering, majoring in commun
 
 {{< /timeline >}}
 
----
-
-<!-- ## Publications -->
-
 ## Open Source Contributions
 
 Overall, I have contributed [173 PRs](https://github.com/pulls?q=is%3Apr+author%3Ashen-shanshan+is%3Amerged+is%3Apublic+org%3Avllm-project) to the vLLM ecosystem. Find more details about all PRs I have contributed [here](https://github.com/pulls?q=is%3Apr+author%3Ashen-shanshan+is%3Amerged+is%3Apublic).
@@ -64,8 +61,6 @@ Overall, I have contributed [173 PRs](https://github.com/pulls?q=is%3Apr+author%
 
 {{< github repo="vllm-project/vllm-ascend" >}}
 
----
-
 ## Projects
 
 {{< github repo="shen-shanshan/cs-self-learning" >}}
@@ -77,8 +72,6 @@ Overall, I have contributed [173 PRs](https://github.com/pulls?q=is%3Apr+author%
 <br>
 
 {{< github repo="shen-shanshan/vllm-maintainer-shepherd-dashboard" >}}
-
----
 
 ## Programming Skills
 
@@ -106,13 +99,9 @@ Overall, I have contributed [173 PRs](https://github.com/pulls?q=is%3Apr+author%
   <img src="https://img.shields.io/badge/-LeetCode-3f3f46?style=flat&logo=leetcode&logoColor=FFA116" class="grid-w20" />
 {{< /gallery >}}
 
----
-
 ## Multilingual Skills
 
 - English: IELTS overall band score of **6.5**
-
----
 
 ## Contact me
 
@@ -125,5 +114,4 @@ You can also have my WeChat through the picture shown below:
 </center>
 
 > NOTE: Remember to add a description about your intentions before sending a request.
-
----
+-->
