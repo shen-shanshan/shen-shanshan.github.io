@@ -6,9 +6,13 @@ showRelatedContent: false
 showDate: false
 ---
 
-## Technical Posts
+## Technical Blogs
 
 {{< article link="/articles/%E6%88%91%E7%9A%84%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2%E5%90%88%E9%9B%86/" >}}
+
+## Vibe Coding Projects
+
+Coming soon.
 
 ## Reading Notes
 

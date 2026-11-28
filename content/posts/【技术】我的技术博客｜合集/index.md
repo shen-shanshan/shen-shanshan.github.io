@@ -1,6 +1,6 @@
 ---
 title: '我的技术博客｜合集'
-date: '2023-11-23T18:59:01+08:00'
+date: '2023-01-01T18:59:01+08:00'
 categories: "技术"
 tags: ["AI", "LLM", "AI Infra"]
 showAuthor: false
@@ -38,7 +38,9 @@ showDate: false
 
 ## AI-Native 实践经验
 
-<!-- <br> -->
+{{< article link="/articles/vllm-dev-skills%E6%89%93%E9%80%A0-ai-native-%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E4%BD%9C%E6%B5%81/" >}}
+
+<br>
 
 {{< article link="/articles/vllm-%E7%A4%BE%E5%8C%BA%E7%BB%B4%E6%8A%A4ai-native-%E7%9A%84-pr-review-%E5%B7%A5%E4%BD%9C%E6%B5%81/" >}}
 
