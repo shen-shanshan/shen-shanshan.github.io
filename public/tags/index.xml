@@ -91,36 +91,6 @@
     </item>
     
     <item>
-      <title>心理学</title>
-      <link>http://localhost:1313/tags/%E5%BF%83%E7%90%86%E5%AD%A6/</link>
-      <pubDate>Sat, 04 Apr 2026 10:40:53 +0800</pubDate>
-      <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E5%BF%83%E7%90%86%E5%AD%A6/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>投资理财</title>
-      <link>http://localhost:1313/tags/%E6%8A%95%E8%B5%84%E7%90%86%E8%B4%A2/</link>
-      <pubDate>Sat, 04 Apr 2026 10:40:53 +0800</pubDate>
-      <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E6%8A%95%E8%B5%84%E7%90%86%E8%B4%A2/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>读书笔记</title>
-      <link>http://localhost:1313/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/</link>
-      <pubDate>Sat, 04 Apr 2026 10:40:53 +0800</pubDate>
-      <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>LLM</title>
       <link>http://localhost:1313/tags/llm/</link>
       <pubDate>Tue, 10 Mar 2026 23:55:19 +0800</pubDate>
@@ -186,46 +156,6 @@
       <pubDate>Sat, 06 Sep 2025 23:59:51 +0800</pubDate>
       <author>youremail@example.com (Shanshan Shen)</author>
       <guid>http://localhost:1313/tags/%E5%8F%8D%E6%80%9D/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>个人健康</title>
-      <link>http://localhost:1313/tags/%E4%B8%AA%E4%BA%BA%E5%81%A5%E5%BA%B7/</link>
-      <pubDate>Sun, 15 Jun 2025 20:53:10 +0800</pubDate>
-      <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E4%B8%AA%E4%BA%BA%E5%81%A5%E5%BA%B7/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>文学</title>
-      <link>http://localhost:1313/tags/%E6%96%87%E5%AD%A6/</link>
-      <pubDate>Sat, 17 May 2025 16:25:35 +0800</pubDate>
-      <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E6%96%87%E5%AD%A6/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>人际交往</title>
-      <link>http://localhost:1313/tags/%E4%BA%BA%E9%99%85%E4%BA%A4%E5%BE%80/</link>
-      <pubDate>Sun, 23 Mar 2025 21:24:07 +0800</pubDate>
-      <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E4%BA%BA%E9%99%85%E4%BA%A4%E5%BE%80/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>经济学</title>
-      <link>http://localhost:1313/tags/%E7%BB%8F%E6%B5%8E%E5%AD%A6/</link>
-      <pubDate>Sun, 15 Dec 2024 11:19:30 +0800</pubDate>
-      <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E7%BB%8F%E6%B5%8E%E5%AD%A6/</guid>
       <description></description>
       
     </item>
@@ -301,11 +231,11 @@
     </item>
     
     <item>
-      <title>学习方法</title>
-      <link>http://localhost:1313/tags/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</link>
-      <pubDate>Wed, 05 Jun 2024 23:19:24 +0000</pubDate>
+      <title>人际交往</title>
+      <link>http://localhost:1313/tags/%E4%BA%BA%E9%99%85%E4%BA%A4%E5%BE%80/</link>
+      <pubDate>Sat, 24 Jun 2023 20:32:24 +0800</pubDate>
       <author>youremail@example.com (Shanshan Shen)</author>
-      <guid>http://localhost:1313/tags/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</guid>
+      <guid>http://localhost:1313/tags/%E4%BA%BA%E9%99%85%E4%BA%A4%E5%BE%80/</guid>
       <description></description>
       
     </item>

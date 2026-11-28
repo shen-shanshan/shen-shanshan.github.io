@@ -6,7 +6,7 @@ showRelatedContent: false
 showDate: false
 ---
 
-https://shen-shanshan.github.io/profile/
+Moved to [shen-shanshan.github.io/profile](https://shen-shanshan.github.io/profile/)
 
 <!--
 ## Overview
